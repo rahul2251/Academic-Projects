@@ -36,7 +36,25 @@ MobileNet is a pre-trained general-purpose model, not a trained or validated e-w
 
 - [Source code](Code/)
 - [Academic project report (PDF)](Project_Report/E-Watste_Management_Project_%20Report.pdf)
-- [Media folder](Screenshots/) — currently contains an icon; application screenshots are not yet included
+- [Screenshot gallery](#screenshots)
+
+## Screenshots
+
+![AI scanner showing a laptop photo, the suggested label and the pickup scheduling form](Screenshots/ai-scanner.webp)
+
+The scanner suggests an item label that the user can add to a pickup request. In this example, MobileNet labels the laptop photo “screen, CRT screen” with 35% confidence. Review the suggestion before confirming the pickup.
+
+| Sign in | Track a pickup and leave feedback |
+| --- | --- |
+| ![GreenCycle login with credentials hidden](Screenshots/login.webp) | ![Accepted request and five-star feedback form](Screenshots/tracking-feedback.webp) |
+
+| Collector’s completed jobs | Administrator’s pickup queue |
+| --- | --- |
+| ![Collector history showing two completed pickups](Screenshots/collector-history.webp) | ![Admin view with request statuses, assignments and CSV export](Screenshots/admin-pickups.webp) |
+
+### Feedback and sentiment summary
+
+![Admin dashboard summarizing three ratings and comments](Screenshots/admin-feedback.webp)
 
 ## Local setup notes
 
