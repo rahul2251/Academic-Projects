@@ -5,7 +5,7 @@
  */
 define('DB_SERVER', 'localhost:3307');
 define('DB_USERNAME', 'root');
-define('DB_PASSWORD', 'machine317');
+define('DB_PASSWORD', (string) getenv('GREENCYCLE_DB_PASSWORD'));
 define('DB_NAME', 'greencycle_db');
 
 /* Attempt to connect to MySQL database */
