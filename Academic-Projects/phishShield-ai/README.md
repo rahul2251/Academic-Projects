@@ -38,7 +38,33 @@ phishShield-ai/
 - [Database schema and sample data](Code/database.sql)
 - [Existing setup overview](Code/README.md) and [detailed setup guide](Code/SETUP_GUIDE.md)
 - [Academic project report (PDF)](Project_Report/PhishShield%20Project%20report.pdf)
-- [Media folder](Screenshots/) — currently contains an icon; add real application captures when available
+- [Screenshot gallery](#screenshots)
+
+## Screenshots
+
+![PhishShield AI home page with URL scanning, email scanning and chatbot features](Screenshots/home.webp)
+
+### User dashboard
+
+![Dashboard showing one safe, one suspicious and one phishing result across three sample scans](Screenshots/user-dashboard.webp)
+
+### URL scanner
+
+![URL scanner displaying a heuristic risk score of 15% and a connection error for the AI service](Screenshots/url-scanner.webp)
+
+In this example, the app could not reach Gemini and used its built-in rules to score the URL. The “Safe” label reflects that limited check. It does not establish that the link is safe to open.
+
+| Create an account | Sign in |
+| --- | --- |
+| ![Registration form with name, email and password fields](Screenshots/register.webp) | ![Sign-in form with a separate admin login link](Screenshots/login.webp) |
+
+| User feedback | Admin analytics |
+| --- | --- |
+| ![Rating form, submission confirmation and feedback history](Screenshots/feedback.webp) | ![Monthly scan trend and distribution of scan results](Screenshots/admin-analytics.webp) |
+
+### Domain management
+
+![Admin blacklist with example domains, reasons for blocking and dates added](Screenshots/admin-blacklist.webp)
 
 ## Local setup
 

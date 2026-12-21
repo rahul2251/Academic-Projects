@@ -42,6 +42,7 @@ Each project folder includes its source code, academic report and its own overvi
 - These are academic prototypes intended for learning and local demonstration, not production services.
 - PhishShield includes a SQL import; the e-waste versions do not currently include standalone SQL dumps.
 - [View the GreenCycle screenshots](Academic-Projects/E-Waste-Management-System/MCA-Sem1-AI-Version/README.md#screenshots) for the AI scanner, pickup tracking, collector portal and admin dashboards.
+- [View the PhishShield AI screenshots](Academic-Projects/phishShield-ai/README.md#screenshots) for the URL scanner, user dashboard and admin tools.
 - Configure passwords and the Gemini API key in the private local web-server environment. See the [private configuration and credential-safety guide](SECURITY.md). Never commit passwords, personal data, real scan contents, or API keys. Use fictional data for demonstrations.
 
 ## Author
