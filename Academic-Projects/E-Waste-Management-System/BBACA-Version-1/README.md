@@ -26,7 +26,37 @@ GreenDream is a PHP/MySQL web application prototype built to support the collect
 
 - [Source code](Code/) — application pages, PHP scripts and assets
 - [Academic project report (PDF)](Project_Report/E%20Waste%20Management%20Project%20Report%20.pdf)
-- [Media folder](Screenshots/) — currently contains an icon; application screenshots are not yet included
+- [Screenshot gallery](#screenshots)
+
+## Screenshots
+
+![GreenDream home page with customer registration and admin sign-in links](Screenshots/home.webp)
+
+### Customer journey
+
+| Registration | Address and profile |
+| --- | --- |
+| ![Contact and account fields on the registration form](Screenshots/registration.webp) | ![Second section of the form with address fields and submit button](Screenshots/registration-details.webp) |
+
+| Customer login | Order confirmation |
+| --- | --- |
+| ![Customer sign-in form with a link to create an account](Screenshots/customer-login.webp) | ![Confirmation that the order was completed](Screenshots/order-confirmation.webp) |
+
+### Administration
+
+| Admin login | Admin dashboard |
+| --- | --- |
+| ![Administrator sign-in form](Screenshots/admin-login.webp) | ![Dashboard with customer, product, sale request, feedback and reporting options](Screenshots/admin-dashboard.webp) |
+
+| Product management | Add a product |
+| --- | --- |
+| ![Controls to view, add, update and delete products](Screenshots/product-management.webp) | ![New product form with ID, name, price, stock and category](Screenshots/add-product.webp) |
+
+| Product inventory | Customer details |
+| --- | --- |
+| ![Inventory table listing products by price, stock and category](Screenshots/inventory.webp) | ![Customer table with all record values hidden](Screenshots/customer-details.webp) |
+
+Personal details and sign-in values are masked in these screenshots.
 
 ## Local setup notes
 
