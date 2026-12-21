@@ -1,7 +1,7 @@
 <?php
 $server_name="localhost:3307";
 $username="root";
-$password="machine317";
+$password=(string) getenv('GREENDREAM_DB_PASSWORD');
 $database_name="ewaste_management";
 
 $conn = new mysqli($server_name, $username, $password, $database_name);

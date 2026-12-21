@@ -32,27 +32,21 @@
 
 ---
 
-## Step 4: Configure Database (if needed)
+## Step 4: Configure the Database Privately
 
-Open `config/db.php` and check these settings:
-```php
-define('DB_HOST', 'localhost');   // Usually localhost
-define('DB_USER', 'root');        // Default XAMPP user
-define('DB_PASS', '');            // Default XAMPP has no password
-define('DB_NAME', 'phishshield_db');
-```
+The application uses `phishshield_db` on the local database server (original setup port 3307).
+
+Set `PHISHSHIELD_DB_PASSWORD` in the private environment of the local PHP web server. The PHP configuration reads the value from that environment. If unset, the password is an empty string; use this only for a disposable local database that is explicitly configured without a password.
+
+Do not write actual database credentials into PHP source files or documentation.
 
 ---
 
-## Step 5: Set Your Gemini API Key
+## Step 5: Set Your Gemini API Key Privately
 
-1. Open `config/config.php`
-2. Find this line:
-   ```php
-   define('GEMINI_API_KEY', 'YOUR_GEMINI_API_KEY_HERE');
-   ```
-3. Replace `YOUR_GEMINI_API_KEY_HERE` with your actual key
-4. Get a free key at: https://aistudio.google.com/
+Set `PHISHSHIELD_GEMINI_API_KEY` in your private local PHP web-server environment. Get your own key from https://aistudio.google.com/.
+
+See the [private configuration guide](../../../SECURITY.md) for a local Apache example. Restart Apache after changes. Do not commit your key or show it in screenshots or diagnostics.
 
 ---
 
@@ -65,17 +59,9 @@ http://localhost/phishshield-ai/
 
 ---
 
-## Default Login Credentials
+## Test Accounts
 
-### User Login
-- Go to: `http://localhost/phishshield-ai/login.php`
-- Email: `john@example.com`
-- Password: `password`
-
-### Admin Login
-- Go to: `http://localhost/phishshield-ai/admin/login.php`
-- Email: `admin@phishshield.ai`
-- Password: `admin123`
+Use fictional details to register a new user. The SQL setup includes demonstration accounts; replace their example passwords before any use beyond a disposable localhost-only test. Never use demo accounts on a public deployment.
 
 ---
 
@@ -97,7 +83,7 @@ phishshield-ai/
 │
 ├── config/
 │   ├── db.php             ← Database connection
-│   ├── config.php         ← Site settings + Gemini key
+│   ├── config.php         ← Site settings + private Gemini environment variable
 │   ├── gemini.php         ← Gemini API functions
 │   └── auth.php           ← Session auth helpers
 │
@@ -186,8 +172,8 @@ Edit `includes/functions.php`:
 | Problem | Solution |
 |---------|----------|
 | Blank page | Enable error display in config.php temporarily |
-| DB connection error | Check db.php credentials, make sure MySQL is running |
-| AI not working | Add your Gemini API key to config.php |
+| DB connection error | Check the private database environment variable and confirm MySQL is running |
+| AI not working | Set the private PHISHSHIELD_GEMINI_API_KEY environment variable |
 | Images not loading | Check that `assets/uploads/profile/` folder exists and is writable |
 | Login fails | Make sure database.sql was imported correctly |
 | 404 errors | Ensure mod_rewrite is enabled in XAMPP |

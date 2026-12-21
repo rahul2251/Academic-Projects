@@ -16,9 +16,9 @@ $extra_css = '<link rel="stylesheet" href="' . SITE_URL . '/assets/css/dashboard
         <?php include '../includes/alerts.php'; ?>
         <div class="ps-card mb-4">
             <h6 class="fw-bold mb-3"><i class="bi bi-robot text-accent me-2"></i>Gemini API Configuration</h6>
-            <p class="text-muted small mb-3">Set your Google Gemini API key in <code style="color:var(--ps-accent);">config/config.php</code></p>
+            <p class="text-muted small mb-3">Set your Google Gemini API key in the private local <code style="color:var(--ps-accent);">PHISHSHIELD_GEMINI_API_KEY</code> environment variable.</p>
             <div class="p-3" style="background:var(--ps-dark3);border-radius:var(--radius-sm);font-family:monospace;font-size:.82rem;color:var(--ps-cyan);">
-                define('GEMINI_API_KEY', 'YOUR_GEMINI_API_KEY_HERE');
+                PHISHSHIELD_GEMINI_API_KEY (set outside the repository)
             </div>
             <p class="text-muted mt-2 small">Get your free API key at <a href="https://aistudio.google.com/" target="_blank" class="text-accent">Google AI Studio →</a></p>
         </div>

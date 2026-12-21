@@ -32,7 +32,7 @@ GreenDream is a PHP/MySQL web application prototype built to support the collect
 
 1. Install a local Apache/PHP/MySQL environment such as XAMPP.
 2. Copy the contents of `Code/` into a dedicated local web directory.
-3. Configure the database connection settings in the PHP scripts using private, local-only credentials.
+3. Set the private `GREENDREAM_DB_PASSWORD` environment variable for the local PHP web server. See the [private configuration guide](../../../SECURITY.md). Do not put the password back into the PHP scripts.
 4. Re-create or import the required database schema from an original database export or verified project documentation. The repository does not include a standalone SQL dump, so a complete database setup is not currently one-click.
 5. Start the local web and database services and open `homepage.html` in the browser through the local server.
 

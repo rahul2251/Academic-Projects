@@ -47,7 +47,7 @@ function gemini_ask($prompt) {
         return 'AI Error: ' . $decoded['error']['message'];
     }
 
-    return 'Unable to get AI response. Please check your Gemini API key in config/config.php.';
+    return 'Unable to get AI response. Please check the PHISHSHIELD_GEMINI_API_KEY environment variable.';
 }
 
 /**

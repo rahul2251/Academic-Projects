@@ -216,7 +216,7 @@
 // Database connection
 $servername = "localhost:3307";
 $dbUsername = "root"; // Default MySQL username for XAMPP
-$dbPassword = "machine317"; // Default MySQL password for XAMPP
+$dbPassword = (string) getenv('GREENDREAM_DB_PASSWORD'); // Read the local database password from the environment
 $dbname = "ewaste_management";
 
 // Create a connection

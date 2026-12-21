@@ -3,7 +3,7 @@
 define('DB_HOST', '127.0.0.1'); // Changed from localhost to 127.0.0.1
 define('DB_PORT', 3307);        // Separate the port
 define('DB_USER', 'root');
-define('DB_PASS', 'machine317');
+define('DB_PASS', (string) getenv('PHISHSHIELD_DB_PASSWORD'));
 define('DB_NAME', 'phishshield_db');
 
 // New connection string format

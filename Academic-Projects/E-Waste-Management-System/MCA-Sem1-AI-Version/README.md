@@ -42,7 +42,7 @@ MobileNet is a pre-trained general-purpose model, not a trained or validated e-w
 
 1. Install Apache/PHP/MySQL (for example, using XAMPP).
 2. Copy the contents of `Code/` into a dedicated local web directory.
-3. Configure `db_connect.php` for a private local database and replace any development-only credential defaults. Do not commit real credentials.
+3. Set the private `GREENCYCLE_DB_PASSWORD` environment variable for the local PHP web server. See the [private configuration guide](../../../SECURITY.md). Do not put the password back into `db_connect.php`.
 4. Create/import the required database schema from an original database export or verified project documentation. A standalone SQL dump is not currently included. The code uses user, pickup request and feedback data.
 5. Start the local web/database services and open `index.html` through the local server. Register a test account according to the intended role workflow.
 6. Internet access is needed for the external JavaScript libraries and pre-trained model referenced by the application.

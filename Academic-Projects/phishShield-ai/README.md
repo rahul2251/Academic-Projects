@@ -45,8 +45,8 @@ phishShield-ai/
 1. Prepare a local Apache/PHP/MySQL environment (such as XAMPP).
 2. Copy the contents of `Code/` into a local web directory.
 3. Import the supplied `database.sql` using a local MySQL management tool.
-4. Update the application database configuration for your own local database settings. The original setup guide documents a non-default MySQL port; ensure it matches your environment.
-5. Configure your own Gemini API access privately. Keep credentials out of version control and use a local-only configuration or environment variables.
+4. Set the private `PHISHSHIELD_DB_PASSWORD` environment variable. The existing setup uses MySQL port 3307; confirm it matches your local environment.
+5. Set the private `PHISHSHIELD_GEMINI_API_KEY` environment variable for your own API access. See the [private configuration guide](../../SECURITY.md).
 6. Run the application through the local server and create a test user. Replace any example credential defaults before use.
 
 The existing setup guides are included for reference; validate them against the current files and your environment. The application has not been re-run as part of this documentation update.

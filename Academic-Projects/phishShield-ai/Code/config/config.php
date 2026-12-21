@@ -15,8 +15,8 @@ define('SESSION_TIMEOUT', 3600);
 define('MAX_UPLOAD_SIZE', 5 * 1024 * 1024); // 5MB
 define('UPLOAD_PATH', ROOT_PATH . '/assets/uploads/profile/');
 
-// Gemini API (set your API key here)
-define('GEMINI_API_KEY', 'YOUR_GEMINI_API_KEY_HERE');
+// Gemini API key is supplied by the local environment
+define('GEMINI_API_KEY', (string) getenv('PHISHSHIELD_GEMINI_API_KEY'));
 define('GEMINI_API_URL', 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent');
 
 // Risk score thresholds

@@ -42,7 +42,7 @@ Each project folder includes its source code, academic report and its own overvi
 - These are academic prototypes intended for learning and local demonstration, not production services.
 - PhishShield includes a SQL import; the e-waste versions do not currently include standalone SQL dumps.
 - The existing `Screenshots/` folders contain an icon rather than actual application captures. Real screenshots can be added in a future portfolio update.
-- Configure local credentials and any external API keys privately. Never commit passwords, personal data, real scan contents, or API keys. Use fictional data for demonstrations.
+- Configure passwords and the Gemini API key in the private local web-server environment. See the [private configuration and credential-safety guide](SECURITY.md). Never commit passwords, personal data, real scan contents, or API keys. Use fictional data for demonstrations.
 
 ## Author
 
